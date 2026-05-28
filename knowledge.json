@@ -1,0 +1,42 @@
+[
+    {
+        "keywords" :["price", "qeemat" ,"cost", "value", "expense", "charge", "fee", "rate", "tariff", "bill", "invoice"],
+        "answer" : "Hamari Price list mein aapko har product ke prices mil jayenge. \nAap hamari website par jaakar ya hamare store mein aakar price list dekh sakte hain."
+    },
+    {
+        "keywords" :["delivery", "shipping", "dispatch", "courier", "logistics", "transportation", "shipment", "freight", "cargo"],
+        "answer" : "Hamari delivery service aapko apne products ko ghar tak pahunchane mein madad karti hai. \nAap hamare delivery options ke baare mein hamari website par jaakar ya hamare customer service se sampark karke jankari le sakte hain."
+    },
+    {
+        "keywords" :["return", "refund", "exchange", "replacement", "cancellation", "policy", "warranty", "guarantee"],
+        "answer" : "Hamari return policy aapko apne products ko return karne, refund lene, ya exchange karne mein madad karti hai. \nAap hamari return policy ke baare mein hamari website par jaakar ya hamare customer service se sampark karke jankari le sakte hain."
+    },
+    {
+        "keywords" :["payment", "method", "option", "gateway", "transaction", "card", "cash", "online", "offline"],
+        "answer" : "Hamare payment options mein aapko alag-alag tarah ke payment methods milenge, jaise ki credit card, debit card, cash on delivery, aur online payment gateways. \nAap hamare payment options ke baare mein hamari website par jaakar ya hamare customer service se sampark karke jankari le sakte hain."
+    },
+    {
+        "keywords" :["customer service", "support", "help", "assistance", "contact", "email", "phone", "chat"],
+        "answer" : "Hamari customer service team aapki madad ke liye hamesha tayar hai. \nAap hamare customer service se sampark karne ke liye hamari website par jaakar contact details dekh sakte hain, ya hamare email, phone, ya chat support ka upyog kar sakte hain."
+    },
+    {
+        "keywords" :["product", "item", "goods", "merchandise", "catalog", "inventory", "stock"],
+        "answer" : "Hamare products mein aapko alag-alag tarah ke items milenge, jaise ki electronics, clothing, home appliances, aur bahut kuch. \nAap hamare product catalog ke baare mein hamari website par jaakar ya hamare store mein aakar jankari le sakte hain."
+    },
+    {
+        "keywords" :["discount", "offer", "sale", "promotion", "deal", "coupon", "voucher"],
+        "answer" : "Hamare discounts aur offers aapko apne pasandida products par achhe deals provide karte hain. \nAap hamare current discounts aur offers ke baare mein hamari website par jaakar ya hamare store mein aakar jankari le sakte hain."
+    },
+    {
+        "keywords" :["warranty", "guarantee", "service", "repair", "maintenance", "support"],
+        "answer" : "Hamare products ke saath aapko warranty aur guarantee milti hai, jo aapko apne products ko repair ya maintain karne mein madad karti hai. \nAap hamare warranty aur service options ke baare mein hamari website par jaakar ya hamare customer service se sampark karke jankari le sakte hain."
+    },
+    {
+        "keywords" :["feedback", "review", "suggestion", "complaint", "testimonial"],
+        "answer" : "Ham aapke feedback aur suggestions ko bahut mahatva dete hain. \nAap hamare feedback form ke through apne vichar hamare saath share kar sakte hain, ya hamare customer service se sampark karke apni baat rakh sakte hain."
+    },
+    {
+        "keywords" :["loyalty program", "rewards", "points", "membership", "benefits"],
+        "answer" : "Hamare loyalty program ke through aap apne purchases par rewards points kama sakte hain, jo aapko future purchases par discounts aur benefits provide karte hain. \nAap hamare loyalty program ke baare mein hamari website par jaakar ya hamare customer service se sampark karke jankari le sakte hain."
+    }
+]
